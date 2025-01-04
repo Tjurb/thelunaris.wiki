@@ -13,6 +13,8 @@ Materials
 - New resources
 
 Environmental
+- New Biomes
+- New Mechanics
 - New Skybox Objects
 - Structures for the Lunaris
 
