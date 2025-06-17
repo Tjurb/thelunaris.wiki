@@ -1,4 +1,4 @@
-This is a list of features I plan to add in the future. They are organized according to the functionality of the feature.
+Version 1.1.0 Planned Features
 
 Crafting Systems
 - The Lunar Crafter
@@ -16,5 +16,9 @@ Environmental
 - New Biomes
 - New Mechanics
 - New Skybox Objects
-- Structures for the Lunaris
+
+Structures
+- Lunar Temple
+- Corrupt Temple
+- Lost Temple
 
