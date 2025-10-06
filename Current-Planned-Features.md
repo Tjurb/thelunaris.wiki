@@ -17,7 +17,7 @@ Materials
 - New resources || (Under Development)
 
 Environmental
-- New Biomes         || (Completed)
+- New Biomes         || (Fine Tunning)
 - New Mechanics      || (Planned)
 - New Skybox Objects || (Planned)
 
