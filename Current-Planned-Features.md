@@ -1,24 +1,30 @@
 Version 1.1.0 Planned Features
 
+Key
+- What's being developed || (STATUS) 
+
+
 Crafting Systems
-- The Lunar Crafter
+- The Lunar Crafter || (On Hold)
 
 Entities
-- 6 new Hostiles
-- 6 new Animals
+- 6 new Hostiles || (Designing)
+- 9 new Animals  || (Designing)
 
 Materials
-- New ores
-- New plants
-- New resources
+- New ores      || (Planned)
+- New plants    || (Fine Tunning)
+- New resources || (Under Development)
 
 Environmental
-- New Biomes
-- New Mechanics
-- New Skybox Objects
+- New Biomes         || (Completed)
+- New Mechanics      || (Planned)
+- New Skybox Objects || (Planned)
 
 Structures
-- Lunar Temple
-- Corrupt Temple
-- Lost Temple
+- Overworld Lunar Temple || (Designing)
+- Lunaris Lunar Temple   || (Designing)
+- Corrupt(LORE) Temple   || (Planned)
+- Lost(LORE) Temple      || (Planned)
+- Ruined(LORE) Temple    || (Planned)
 
