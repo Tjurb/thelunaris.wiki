@@ -18,7 +18,7 @@ Materials
 
 Environmental
 - New Biomes         || (Fine Tunning)
-- New Mechanics      || (Planned)
+- New Mechanics      || (Designing)
 - New Skybox Objects || (Planned)
 
 Structures
